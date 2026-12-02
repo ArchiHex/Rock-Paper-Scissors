@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rock-Paper-Scissors</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <main class="game">
+        <header class="game__header">
+            <p class="eyebrow">Best of luck!</p>
+            <h1>Rock <span>•</span> Paper <span>•</span> Scissors</h1>
+        </header>
+
+        <section class="scoreboard" aria-label="Scoreboard">
+            <div class="score">
+                <span>You</span>
+                <strong id="playerScore">0</strong>
+            </div>
+            <div class="score score--draw">
+                <span>Draws</span>
+                <strong id="drawScore">0</strong>
+            </div>
+            <div class="score">
+                <span>Robot</span>
+                <strong id="computerScore">0</strong>
+            </div>
+        </section>
+
+        <section class="arena" aria-live="polite">
+            <div class="fighter">
+                <span class="fighter__label">You chose</span>
+                <div class="choice choice--player" id="playerChoice">❔</div>
+            </div>
+            <div class="versus">VS</div>
+            <div class="fighter">
+                <span class="fighter__label">Robot chose</span>
+                <div class="choice choice--computer" id="computerChoice">❔</div>
+            </div>
+        </section>
+
+        <p class="result" id="res">Pick your move!</p>
+
+        <section class="moves" aria-label="Choose your move">
+            <button class="move" type="button" onclick="Play('Rock')" aria-label="Choose rock">
+                <span class="move__icon">✊</span>
+                <span class="move__name">Rock</span>
+            </button>
+            <button class="move" type="button" onclick="Play('Paper')" aria-label="Choose paper">
+                <span class="move__icon">✋</span>
+                <span class="move__name">Paper</span>
+            </button>
+            <button class="move" type="button" onclick="Play('Scissors')" aria-label="Choose scissors">
+                <span class="move__icon">✌️</span>
+                <span class="move__name">Scissors</span>
+            </button>
+        </section>
+
+        <button class="reset" type="button" onclick="ResetGame()">Reset score</button>
+    </main>
+</body>
+<script src="index.js"></script>
+</html>
